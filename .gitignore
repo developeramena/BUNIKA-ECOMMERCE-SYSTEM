@@ -1,0 +1,22 @@
+# Login credentials and project information
+**/01 LOGIN DETAILS & PROJECT INFO.txt
+
+# Local database credentials
+/admin/inc/config.php
+
+# Original database dump containing users, emails and passwords
+/DATABASE\ FILE/
+
+# Environment files
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editors and operating systems
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
